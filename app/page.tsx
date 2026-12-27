@@ -237,6 +237,34 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="w-full py-12 md:py-20 bg-muted/30">
+          <div className="container px-4 md:px-6">
+            <div className="flex flex-col items-center justify-center space-y-4 text-center">
+              <div className="space-y-2">
+                <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl text-primary">
+                  Consultation Fees
+                </h2>
+                <p className="max-w-[700px] text-muted-foreground md:text-xl/relaxed mx-auto">
+                  Our consultation and emergency charges, effective 1 January 2027.
+                </p>
+                <p lang="hi" className="text-sm text-muted-foreground italic">
+                  परामर्श एवं इमरजेंसी शुल्क — 1 जनवरी, 2027 से मान्य।
+                </p>
+              </div>
+            </div>
+            <div className="mx-auto mt-8 max-w-3xl">
+              <Image
+                alt="Shanti Nursing Home consultation and emergency fees, Monday to Saturday and Sunday, effective 1 January 2027"
+                className="mx-auto w-full h-auto overflow-hidden rounded-xl border shadow-md"
+                src="/consultation-fees.jpg"
+                width={1600}
+                height={1120}
+                sizes="(max-width: 768px) 100vw, 768px"
+              />
+            </div>
+          </div>
+        </section>
+
         <section className="w-full py-12 md:py-20 bg-white">
           <div className="container px-4 md:px-6">
             <div className="flex flex-col items-center justify-center space-y-4 text-center">
